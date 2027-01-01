@@ -61,7 +61,7 @@
     }
   </script>
 
-  <!-- Structured Data -->
+  <!-- Structured Data: connect the academy, founder and official biography -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -73,35 +73,49 @@
         "url": "https://quranlearninghub.github.io/",
         "image": "https://quranlearninghub.github.io/assets/images/hero-banner.jpg",
         "description": "Personalised one-to-one online Quran classes for children and adults, including Noorani Qaida, Quran reading with Tajweed, Hifz, revision, Salah, daily duas and basic Islamic studies.",
-        "founder": { "@id": "https://quranlearninghub.github.io/#founder" },
+        "founder": {"@id": "https://quranlearninghub.github.io/about-muhammad-talha/#person"},
         "areaServed": ["United States", "United Kingdom", "Canada", "Australia", "Portugal", "Worldwide"],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "enquiries",
+          "telephone": "+923194939556",
+          "url": "https://wa.me/923194939556"
+        },
         "sameAs": [
-          "https://www.linkedin.com/in/muhammad-talha-mphil-14b771285/",
           "https://www.facebook.com/share/1FCe73viMv/",
           "https://www.instagram.com/m.talha.aslam786/",
-          "https://www.youtube.com/@talhaaslam2413",
-          "https://wa.me/923194939556"
+          "https://www.youtube.com/@talhaaslam2413"
         ]
       },
       {
         "@type": "Person",
-        "@id": "https://quranlearninghub.github.io/#founder",
+        "@id": "https://quranlearninghub.github.io/about-muhammad-talha/#person",
         "name": "Muhammad Talha",
-        "jobTitle": "Online Quran Teacher",
-        "description": "Hafiz-e-Quran, Aalim and MPhil in Islamic Studies with eight years of online Quran teaching experience.",
-        "url": "https://quranlearninghub.github.io/",
+        "alternateName": "Muhammad Talha Aslam",
+        "jobTitle": ["Islamic Studies Scholar", "Quran Educator"],
+        "description": "Hafiz-e-Quran, Aalim and MPhil-qualified Islamic Studies scholar from Lahore, Pakistan, with more than eight years of online Quran teaching experience and founder of Quran Learning Hub.",
+        "image": "https://quranlearninghub.github.io/assets/images/teacher-talha.jpg",
+        "url": "https://quranlearninghub.github.io/about-muhammad-talha/",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Lahore Leads University"
+        },
+        "knowsAbout": ["Quran education", "Quran recitation", "Tajweed", "Hifz al-Quran", "Islamic Studies"],
         "sameAs": [
           "https://www.linkedin.com/in/muhammad-talha-mphil-14b771285/",
+          "https://www.facebook.com/share/1FCe73viMv/",
+          "https://www.instagram.com/m.talha.aslam786/",
           "https://www.youtube.com/@talhaaslam2413"
         ],
-        "worksFor": { "@id": "https://quranlearninghub.github.io/#organization" }
+        "worksFor": {"@id": "https://quranlearninghub.github.io/#organization"},
+        "mainEntityOfPage": "https://quranlearninghub.github.io/about-muhammad-talha/"
       },
       {
         "@type": "WebSite",
         "@id": "https://quranlearninghub.github.io/#website",
         "url": "https://quranlearninghub.github.io/",
         "name": "Quran Learning Hub",
-        "publisher": { "@id": "https://quranlearninghub.github.io/#organization" },
+        "publisher": {"@id": "https://quranlearninghub.github.io/#organization"},
         "inLanguage": "en"
       }
     ]
@@ -559,6 +573,8 @@
               <span>1-on-1 lessons for kids &amp; adults</span>
             </li>
           </ul>
+
+          <p class="mt-5 text-sm font-semibold"><a href="/about-muhammad-talha/" class="text-forest underline decoration-gold-dark underline-offset-4">Read Muhammad Talha’s full professional profile</a></p>
 
           <div class="mt-7 flex flex-wrap gap-3.5">
             <a href="#contact" class="inline-flex items-center justify-center rounded-xl bg-forest px-6 py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-deep">
